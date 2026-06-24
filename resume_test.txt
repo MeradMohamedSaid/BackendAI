@@ -1,0 +1,69 @@
+MERAD Mohamed Said
+
+meradmohamedsaid@gmail.com | +213 549 00 55 27 Date of Birth: 06/04/2004 | Nationality: Algerian GitHub | LinkedIn
+
+## SUMMARY
+
+Competitive programmer, Software Developer & UI/UX Designer specializing in AI-powered web applications.
+
+## EDUCATION
+
+University of Mohamed Khider Biskra Biskra, Algeria Master of Science in Artificial Intelligence Sep 2024 – Present
+
+- • Designed, built, trained and understood complex machine/deep learning models.
+- • Developed and trained an ECG signal classifier and a grammatical error detection system.
+- • Fine-tuned multiple models, including text summarization models.
+
+
+University of Mohamed Khider Biskra Biskra, Algeria Bachelor in Computer Science Systems Sep 2021 – Aug 2024
+
+- • GPA: 13.59/20 (Ranked 8th in cohort (top 5%)).
+- • Bachelor’s Thesis: "Life Flow" a blood bank management system.
+- • Developed the platform using React.js, Express.js, and MySQL.
+- • Designed and implemented dedicated dashboards for all system stakeholders, including donors, clinics, donation laboratories, and storage centers.
+- • Served as Lead Manager, Full-Stack Developer, and UI/UX Designer, following Agile/Scrum methodologies.
+
+
+## INTERNSHIPS
+
+### SONATRACH - Administration of Maintenance (IT Department) Mar 2026 – Apr 2026
+
+- • Analyzed the department’s IT infrastructure and technical stack, focusing on enterprise-level system architecture.
+- • Gained hands-on exposure to database management and web development using Oracle APEX, PL/SQL, and SQL Developer.
+
+
+### 48h Delivery - Biskra Branch Jan 2026 – Feb 2026
+
+- • Mastered EcoTrack and proprietary logistics software for end-to-end package lifecycle management.
+- • Managed local inventory workflows, including the processing of high-priority shipments and the organization of Returns (Retours) and missing items.
+- • Optimized package tracking and data entry protocols to ensure adherence to 48-hour delivery SLAs.
+- • Collaborated on warehouse organization strategies to streamline the sorting and dispatching of regional goods.
+
+
+## PROJECTS & EXPERIENCE
+
+- • Appointment Management System: Designed and developed a complete appointment scheduling platform for a local medical doctor. June 2023
+- • Medical Clinic Management System (Tabibi): Developed web-based solutions for managing patient records, appointments, and clinical workflows. June 2024 – March 2025
+- • Audio Echo Filtering Application: Worked as a UI/UX Designer, designing intuitive interfaces and user flows for an audio processing application focused on echoing and sound effects. February 2024
+- • Directis-360: Designed and developed a full solutions that works as a management system for private schools in Algeria. April 2025 – Present
+
+
+## TECHNICAL SKILLS
+
+- • Development: Python, Java, JavaScript, TypeScript, C/C++, HTML5/CSS3.
+- • Design & UI/UX: Figma, Adobe Photoshop, Adobe Illustrator.
+- • Frameworks/Tools: ReactJS, NextJS, Tailwind, MySQL, Mangodb, Git, GitHub, Pandas.
+- • Methodologies: Agile-Scrum, AI Development, Project management.
+- • Languages: Arabic (Native), English (C1), French (B1).
+
+
+## ACHIEVEMENTS
+
+- • DCPC 2024: Organizer of the 2024 edition of the Debug Club Programming Contest.
+- • Algerian Best Programmers 2024: Participant in the Second Edition of the National University Competition for Best Programmers.
+- • AI Coding Run 2024: Winner of the first edition of the National Programming & AI Competition.
+- • ALCPC 2023: Ranked 5th in the Algerian Collegiate Programming Contest.
+- • DCPC 2023: Member of the design team for the first edition of the Debug Club Programming Contest.
+
+
+I authorize the processing of my personal data contained in my curriculum vitae according to art. 13 of the Legislative Decree 196/2003 and art. 13 GDPR (EU Regulation 2016/679) for university admission purposes.

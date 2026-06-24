@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pdfplumber
+spacy
+httpx
+python-multipart
+pydantic
+python-dotenv
+numpy<2
+torch
+transformers<5
+safetensors
+ipython
+opendataloader-pdf
